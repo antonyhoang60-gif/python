@@ -10,3 +10,4 @@ elif batterie < 30 and batterie >= 10 :
     print("Faible")
 elif batterie < 10 and batterie >=0 :
     print("Critique")
+
